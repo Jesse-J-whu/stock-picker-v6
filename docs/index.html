@@ -192,7 +192,7 @@ body {
 <div class="header">
     <h1>长周期鸭口选股 V6</h1>
     <div class="meta">
-        <span>2026年12月30日 16:13 北京时间更新</span>
+        <span>2026年12月31日 16:14 北京时间更新</span>
         <span class="count">16 只</span>
     </div>
     <div class="tags">
@@ -220,11 +220,11 @@ body {
 </div>
 
 <div class="disclaimer" id="data-status">
-    行情日期 2026-12-30 · 前复权 · 覆盖 5030/5030 · 已计算 4833 · 历史不足 197 · 沪深当日交易股票（不含北交所/停牌/ST） · 周/月含未结束周期<br>价格：前复权；放量指标：成交量（非成交额）。
+    行情日期 2026-12-31 · 前复权 · 覆盖 5031/5031 · 已计算 4833 · 历史不足 198 · 沪深当日交易股票（不含北交所/停牌/ST） · 周/月含未结束周期<br>价格：前复权；放量指标：成交量（非成交额）。
     <br><span id="freshness-warning"></span>
 </div>
 <script>
-const dataDay = "行情日期 2026-12-30 · 前复权 · 覆盖 5030/5030 · 已计算 4833 · 历史不足 197 · 沪深当日交易股票（不含北交所/停牌/ST） · 周/月含未结束周期".match(/\d{4}-\d{2}-\d{2}/);
+const dataDay = "行情日期 2026-12-31 · 前复权 · 覆盖 5031/5031 · 已计算 4833 · 历史不足 198 · 沪深当日交易股票（不含北交所/停牌/ST） · 周/月含未结束周期".match(/\d{4}-\d{2}-\d{2}/);
 if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400000) {
   document.getElementById("freshness-warning").textContent =
     "提示：行情日期距今超过4天，可能为休市或任务未更新，请核对运行状态。";
@@ -240,307 +240,62 @@ if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400
 <div class="stock-card">
     <div class="card-top">
         <div>
+            <div class="stock-name">田中精机</div>
+            <div class="stock-code">300461</div>
+        </div>
+        <div class="stock-price">
+            
+            <div class="price-value up">
+                59.91
+            </div>
+            <div class="price-change up">
+                +0.05%
+            </div>
+            
+        </div>
+    </div>
+    
+    <div class="card-bottom">
+        <div class="metric">
+            <div class="metric-label">开盘</div>
+            <div class="metric-value">57.95</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">最高</div>
+            <div class="metric-value">61.60</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">最低</div>
+            <div class="metric-value">56.28</div>
+        </div>
+    </div>
+    
+    
+    <div class="signal-row">
+        <span class="sig sig-boll">BOLL 月✓ 周✓</span>
+        <span class="sig sig-macd">MACD 月✓ 或 周✗</span>
+        <span class="sig sig-obv">OBV 月✓ 周✓</span>
+        <span class="sig sig-dma">DMA 周✓</span>
+        <span class="sig sig-amo">成交量 ✓</span>
+        <span class="sig sig-kdj">KDJ 月✓</span>
+        <span class="sig sig-v4">MA5 月✓</span>
+        <span class="sig sig-cap">流通市值 86.70亿 ✓</span>
+        <span class="sig sig-gap">跳空 月✗ 或 周✓</span>
+        <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
+    </div>
+    
+</div>
+
+<div class="stock-card">
+    <div class="card-top">
+        <div>
             <div class="stock-name">东方海洋</div>
             <div class="stock-code">002086</div>
         </div>
         <div class="stock-price">
             
             <div class="price-value down">
-                6.11
-            </div>
-            <div class="price-change down">
-                -10.01%
-            </div>
-            
-        </div>
-    </div>
-    
-    <div class="card-bottom">
-        <div class="metric">
-            <div class="metric-label">开盘</div>
-            <div class="metric-value">6.52</div>
-        </div>
-        <div class="metric">
-            <div class="metric-label">最高</div>
-            <div class="metric-value">6.56</div>
-        </div>
-        <div class="metric">
-            <div class="metric-label">最低</div>
-            <div class="metric-value">6.11</div>
-        </div>
-    </div>
-    
-    
-    <div class="signal-row">
-        <span class="sig sig-boll">BOLL 月✓ 周✓</span>
-        <span class="sig sig-macd">MACD 月✓ 或 周✗</span>
-        <span class="sig sig-obv">OBV 月✓ 周✓</span>
-        <span class="sig sig-dma">DMA 周✓</span>
-        <span class="sig sig-amo">成交量 ✓</span>
-        <span class="sig sig-kdj">KDJ 月✓</span>
-        <span class="sig sig-v4">MA5 月✓</span>
-        <span class="sig sig-cap">流通市值 96.60亿 ✓</span>
-        <span class="sig sig-gap">跳空 月✓ 或 周✓</span>
-        <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
-    </div>
-    
-</div>
-
-<div class="stock-card">
-    <div class="card-top">
-        <div>
-            <div class="stock-name">田中精机</div>
-            <div class="stock-code">300461</div>
-        </div>
-        <div class="stock-price">
-            
-            <div class="price-value down">
-                59.88
-            </div>
-            <div class="price-change down">
-                -0.02%
-            </div>
-            
-        </div>
-    </div>
-    
-    <div class="card-bottom">
-        <div class="metric">
-            <div class="metric-label">开盘</div>
-            <div class="metric-value">59.01</div>
-        </div>
-        <div class="metric">
-            <div class="metric-label">最高</div>
-            <div class="metric-value">62.50</div>
-        </div>
-        <div class="metric">
-            <div class="metric-label">最低</div>
-            <div class="metric-value">57.50</div>
-        </div>
-    </div>
-    
-    
-    <div class="signal-row">
-        <span class="sig sig-boll">BOLL 月✓ 周✓</span>
-        <span class="sig sig-macd">MACD 月✓ 或 周✗</span>
-        <span class="sig sig-obv">OBV 月✓ 周✓</span>
-        <span class="sig sig-dma">DMA 周✓</span>
-        <span class="sig sig-amo">成交量 ✓</span>
-        <span class="sig sig-kdj">KDJ 月✓</span>
-        <span class="sig sig-v4">MA5 月✓</span>
-        <span class="sig sig-cap">流通市值 86.65亿 ✓</span>
-        <span class="sig sig-gap">跳空 月✗ 或 周✓</span>
-        <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
-    </div>
-    
-</div>
-
-<div class="stock-card">
-    <div class="card-top">
-        <div>
-            <div class="stock-name">天融信</div>
-            <div class="stock-code">002212</div>
-        </div>
-        <div class="stock-price">
-            
-            <div class="price-value up">
-                10.43
-            </div>
-            <div class="price-change up">
-                +1.76%
-            </div>
-            
-        </div>
-    </div>
-    
-    <div class="card-bottom">
-        <div class="metric">
-            <div class="metric-label">开盘</div>
-            <div class="metric-value">11.02</div>
-        </div>
-        <div class="metric">
-            <div class="metric-label">最高</div>
-            <div class="metric-value">11.28</div>
-        </div>
-        <div class="metric">
-            <div class="metric-label">最低</div>
-            <div class="metric-value">10.24</div>
-        </div>
-    </div>
-    
-    
-    <div class="signal-row">
-        <span class="sig sig-boll">BOLL 月✓ 周✓</span>
-        <span class="sig sig-macd">MACD 月✓ 或 周✗</span>
-        <span class="sig sig-obv">OBV 月✓ 周✓</span>
-        <span class="sig sig-dma">DMA 周✓</span>
-        <span class="sig sig-amo">成交量 ✓</span>
-        <span class="sig sig-kdj">KDJ 月✓</span>
-        <span class="sig sig-v4">MA5 月✓</span>
-        <span class="sig sig-cap">流通市值 121.70亿 ✓</span>
-        <span class="sig sig-gap">跳空 月✗ 或 周✓</span>
-        <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
-    </div>
-    
-</div>
-
-<div class="stock-card">
-    <div class="card-top">
-        <div>
-            <div class="stock-name">飞亚达</div>
-            <div class="stock-code">000026</div>
-        </div>
-        <div class="stock-price">
-            
-            <div class="price-value down">
-                28.62
-            </div>
-            <div class="price-change down">
-                -10.00%
-            </div>
-            
-        </div>
-    </div>
-    
-    <div class="card-bottom">
-        <div class="metric">
-            <div class="metric-label">开盘</div>
-            <div class="metric-value">32.23</div>
-        </div>
-        <div class="metric">
-            <div class="metric-label">最高</div>
-            <div class="metric-value">32.37</div>
-        </div>
-        <div class="metric">
-            <div class="metric-label">最低</div>
-            <div class="metric-value">28.62</div>
-        </div>
-    </div>
-    
-    
-    <div class="signal-row">
-        <span class="sig sig-boll">BOLL 月✓ 周✓</span>
-        <span class="sig sig-macd">MACD 月✓ 或 周✓</span>
-        <span class="sig sig-obv">OBV 月✓ 周✓</span>
-        <span class="sig sig-dma">DMA 周✓</span>
-        <span class="sig sig-amo">成交量 ✓</span>
-        <span class="sig sig-kdj">KDJ 月✓</span>
-        <span class="sig sig-v4">MA5 月✓</span>
-        <span class="sig sig-cap">流通市值 104.30亿 ✓</span>
-        <span class="sig sig-gap">跳空 月✗ 或 周✓</span>
-        <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
-    </div>
-    
-</div>
-
-<div class="stock-card">
-    <div class="card-top">
-        <div>
-            <div class="stock-name">同星科技</div>
-            <div class="stock-code">301252</div>
-        </div>
-        <div class="stock-price">
-            
-            <div class="price-value down">
-                58.90
-            </div>
-            <div class="price-change down">
-                -6.85%
-            </div>
-            
-        </div>
-    </div>
-    
-    <div class="card-bottom">
-        <div class="metric">
-            <div class="metric-label">开盘</div>
-            <div class="metric-value">62.73</div>
-        </div>
-        <div class="metric">
-            <div class="metric-label">最高</div>
-            <div class="metric-value">62.90</div>
-        </div>
-        <div class="metric">
-            <div class="metric-label">最低</div>
-            <div class="metric-value">58.41</div>
-        </div>
-    </div>
-    
-    
-    <div class="signal-row">
-        <span class="sig sig-boll">BOLL 月✓ 周✓</span>
-        <span class="sig sig-macd">MACD 月✓ 或 周✗</span>
-        <span class="sig sig-obv">OBV 月✓ 周✓</span>
-        <span class="sig sig-dma">DMA 周✓</span>
-        <span class="sig sig-amo">成交量 ✓</span>
-        <span class="sig sig-kdj">KDJ 月✓</span>
-        <span class="sig sig-v4">MA5 月✓</span>
-        <span class="sig sig-cap">流通市值 80.44亿 ✓</span>
-        <span class="sig sig-gap">跳空 月✗ 或 周✓</span>
-        <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
-    </div>
-    
-</div>
-
-<div class="stock-card">
-    <div class="card-top">
-        <div>
-            <div class="stock-name">秦川机床</div>
-            <div class="stock-code">000837</div>
-        </div>
-        <div class="stock-price">
-            
-            <div class="price-value down">
-                15.26
-            </div>
-            <div class="price-change down">
-                -5.10%
-            </div>
-            
-        </div>
-    </div>
-    
-    <div class="card-bottom">
-        <div class="metric">
-            <div class="metric-label">开盘</div>
-            <div class="metric-value">16.31</div>
-        </div>
-        <div class="metric">
-            <div class="metric-label">最高</div>
-            <div class="metric-value">16.58</div>
-        </div>
-        <div class="metric">
-            <div class="metric-label">最低</div>
-            <div class="metric-value">15.02</div>
-        </div>
-    </div>
-    
-    
-    <div class="signal-row">
-        <span class="sig sig-boll">BOLL 月✓ 周✓</span>
-        <span class="sig sig-macd">MACD 月✓ 或 周✗</span>
-        <span class="sig sig-obv">OBV 月✓ 周✓</span>
-        <span class="sig sig-dma">DMA 周✓</span>
-        <span class="sig sig-amo">成交量 ✓</span>
-        <span class="sig sig-kdj">KDJ 月✓</span>
-        <span class="sig sig-v4">MA5 月✓</span>
-        <span class="sig sig-cap">流通市值 153.73亿 ✓</span>
-        <span class="sig sig-gap">跳空 月✗ 或 周✓</span>
-        <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
-    </div>
-    
-</div>
-
-<div class="stock-card">
-    <div class="card-top">
-        <div>
-            <div class="stock-name">襄阳轴承</div>
-            <div class="stock-code">000678</div>
-        </div>
-        <div class="stock-price">
-            
-            <div class="price-value down">
-                14.52
+                5.50
             </div>
             <div class="price-change down">
                 -9.98%
@@ -552,15 +307,15 @@ if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400
     <div class="card-bottom">
         <div class="metric">
             <div class="metric-label">开盘</div>
-            <div class="metric-value">15.91</div>
+            <div class="metric-value">5.60</div>
         </div>
         <div class="metric">
             <div class="metric-label">最高</div>
-            <div class="metric-value">16.00</div>
+            <div class="metric-value">5.77</div>
         </div>
         <div class="metric">
             <div class="metric-label">最低</div>
-            <div class="metric-value">14.52</div>
+            <div class="metric-value">5.50</div>
         </div>
     </div>
     
@@ -573,154 +328,7 @@ if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400
         <span class="sig sig-amo">成交量 ✓</span>
         <span class="sig sig-kdj">KDJ 月✓</span>
         <span class="sig sig-v4">MA5 月✓</span>
-        <span class="sig sig-cap">流通市值 66.74亿 ✓</span>
-        <span class="sig sig-gap">跳空 月✗ 或 周✓</span>
-        <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
-    </div>
-    
-</div>
-
-<div class="stock-card">
-    <div class="card-top">
-        <div>
-            <div class="stock-name">海洋王</div>
-            <div class="stock-code">002724</div>
-        </div>
-        <div class="stock-price">
-            
-            <div class="price-value down">
-                10.71
-            </div>
-            <div class="price-change down">
-                -10.00%
-            </div>
-            
-        </div>
-    </div>
-    
-    <div class="card-bottom">
-        <div class="metric">
-            <div class="metric-label">开盘</div>
-            <div class="metric-value">11.10</div>
-        </div>
-        <div class="metric">
-            <div class="metric-label">最高</div>
-            <div class="metric-value">11.27</div>
-        </div>
-        <div class="metric">
-            <div class="metric-label">最低</div>
-            <div class="metric-value">10.71</div>
-        </div>
-    </div>
-    
-    
-    <div class="signal-row">
-        <span class="sig sig-boll">BOLL 月✓ 周✓</span>
-        <span class="sig sig-macd">MACD 月✓ 或 周✗</span>
-        <span class="sig sig-obv">OBV 月✓ 周✓</span>
-        <span class="sig sig-dma">DMA 周✓</span>
-        <span class="sig sig-amo">成交量 ✓</span>
-        <span class="sig sig-kdj">KDJ 月✓</span>
-        <span class="sig sig-v4">MA5 月✓</span>
-        <span class="sig sig-cap">流通市值 60.74亿 ✓</span>
-        <span class="sig sig-gap">跳空 月✗ 或 周✓</span>
-        <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
-    </div>
-    
-</div>
-
-<div class="stock-card">
-    <div class="card-top">
-        <div>
-            <div class="stock-name">地素时尚</div>
-            <div class="stock-code">603587</div>
-        </div>
-        <div class="stock-price">
-            
-            <div class="price-value down">
-                15.67
-            </div>
-            <div class="price-change down">
-                -0.06%
-            </div>
-            
-        </div>
-    </div>
-    
-    <div class="card-bottom">
-        <div class="metric">
-            <div class="metric-label">开盘</div>
-            <div class="metric-value">15.53</div>
-        </div>
-        <div class="metric">
-            <div class="metric-label">最高</div>
-            <div class="metric-value">15.75</div>
-        </div>
-        <div class="metric">
-            <div class="metric-label">最低</div>
-            <div class="metric-value">15.33</div>
-        </div>
-    </div>
-    
-    
-    <div class="signal-row">
-        <span class="sig sig-boll">BOLL 月✓ 周✓</span>
-        <span class="sig sig-macd">MACD 月✓ 或 周✗</span>
-        <span class="sig sig-obv">OBV 月✓ 周✓</span>
-        <span class="sig sig-dma">DMA 周✓</span>
-        <span class="sig sig-amo">成交量 ✓</span>
-        <span class="sig sig-kdj">KDJ 月✓</span>
-        <span class="sig sig-v4">MA5 月✓</span>
-        <span class="sig sig-cap">流通市值 74.07亿 ✓</span>
-        <span class="sig sig-gap">跳空 月✓ 或 周✓</span>
-        <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
-    </div>
-    
-</div>
-
-<div class="stock-card">
-    <div class="card-top">
-        <div>
-            <div class="stock-name">绿盟科技</div>
-            <div class="stock-code">300369</div>
-        </div>
-        <div class="stock-price">
-            
-            <div class="price-value down">
-                17.34
-            </div>
-            <div class="price-change down">
-                -2.53%
-            </div>
-            
-        </div>
-    </div>
-    
-    <div class="card-bottom">
-        <div class="metric">
-            <div class="metric-label">开盘</div>
-            <div class="metric-value">17.88</div>
-        </div>
-        <div class="metric">
-            <div class="metric-label">最高</div>
-            <div class="metric-value">18.32</div>
-        </div>
-        <div class="metric">
-            <div class="metric-label">最低</div>
-            <div class="metric-value">17.14</div>
-        </div>
-    </div>
-    
-    
-    <div class="signal-row">
-        <span class="sig sig-boll">BOLL 月✓ 周✓</span>
-        <span class="sig sig-macd">MACD 月✓ 或 周✗</span>
-        <span class="sig sig-obv">OBV 月✓ 周✓</span>
-        <span class="sig sig-dma">DMA 周✓</span>
-        <span class="sig sig-amo">成交量 ✓</span>
-        <span class="sig sig-kdj">KDJ 月✓</span>
-        <span class="sig sig-v4">MA5 月✓</span>
-        <span class="sig sig-cap">流通市值 142.04亿 ✓</span>
+        <span class="sig sig-cap">流通市值 86.95亿 ✓</span>
         <span class="sig sig-gap">跳空 月✓ 或 周✓</span>
         <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
     </div>
@@ -736,10 +344,10 @@ if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400
         <div class="stock-price">
             
             <div class="price-value up">
-                23.62
+                28.34
             </div>
             <div class="price-change up">
-                +5.92%
+                +19.98%
             </div>
             
         </div>
@@ -748,15 +356,15 @@ if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400
     <div class="card-bottom">
         <div class="metric">
             <div class="metric-label">开盘</div>
-            <div class="metric-value">22.48</div>
+            <div class="metric-value">23.99</div>
         </div>
         <div class="metric">
             <div class="metric-label">最高</div>
-            <div class="metric-value">25.49</div>
+            <div class="metric-value">28.34</div>
         </div>
         <div class="metric">
             <div class="metric-label">最低</div>
-            <div class="metric-value">22.23</div>
+            <div class="metric-value">23.20</div>
         </div>
     </div>
     
@@ -769,7 +377,7 @@ if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400
         <span class="sig sig-amo">成交量 ✓</span>
         <span class="sig sig-kdj">KDJ 月✓</span>
         <span class="sig sig-v4">MA5 月✓</span>
-        <span class="sig sig-cap">流通市值 42.57亿 ✓</span>
+        <span class="sig sig-cap">流通市值 51.08亿 ✓</span>
         <span class="sig sig-gap">跳空 月✗ 或 周✓</span>
         <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
     </div>
@@ -779,16 +387,16 @@ if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400
 <div class="stock-card">
     <div class="card-top">
         <div>
-            <div class="stock-name">南方传媒</div>
-            <div class="stock-code">601900</div>
+            <div class="stock-name">天融信</div>
+            <div class="stock-code">002212</div>
         </div>
         <div class="stock-price">
             
             <div class="price-value up">
-                16.11
+                11.47
             </div>
             <div class="price-change up">
-                +1.70%
+                +9.97%
             </div>
             
         </div>
@@ -797,15 +405,15 @@ if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400
     <div class="card-bottom">
         <div class="metric">
             <div class="metric-label">开盘</div>
-            <div class="metric-value">15.75</div>
+            <div class="metric-value">10.80</div>
         </div>
         <div class="metric">
             <div class="metric-label">最高</div>
-            <div class="metric-value">16.28</div>
+            <div class="metric-value">11.47</div>
         </div>
         <div class="metric">
             <div class="metric-label">最低</div>
-            <div class="metric-value">15.74</div>
+            <div class="metric-value">10.64</div>
         </div>
     </div>
     
@@ -818,7 +426,7 @@ if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400
         <span class="sig sig-amo">成交量 ✓</span>
         <span class="sig sig-kdj">KDJ 月✓</span>
         <span class="sig sig-v4">MA5 月✓</span>
-        <span class="sig sig-cap">流通市值 142.09亿 ✓</span>
+        <span class="sig sig-cap">流通市值 133.84亿 ✓</span>
         <span class="sig sig-gap">跳空 月✗ 或 周✓</span>
         <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
     </div>
@@ -828,16 +436,16 @@ if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400
 <div class="stock-card">
     <div class="card-top">
         <div>
-            <div class="stock-name">鹿山新材</div>
-            <div class="stock-code">603051</div>
+            <div class="stock-name">同星科技</div>
+            <div class="stock-code">301252</div>
         </div>
         <div class="stock-price">
             
-            <div class="price-value down">
-                27.54
+            <div class="price-value up">
+                60.42
             </div>
-            <div class="price-change down">
-                -10.00%
+            <div class="price-change up">
+                +2.58%
             </div>
             
         </div>
@@ -846,28 +454,175 @@ if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400
     <div class="card-bottom">
         <div class="metric">
             <div class="metric-label">开盘</div>
-            <div class="metric-value">30.00</div>
+            <div class="metric-value">57.75</div>
         </div>
         <div class="metric">
             <div class="metric-label">最高</div>
-            <div class="metric-value">30.00</div>
+            <div class="metric-value">61.75</div>
         </div>
         <div class="metric">
             <div class="metric-label">最低</div>
-            <div class="metric-value">27.54</div>
+            <div class="metric-value">57.00</div>
         </div>
     </div>
     
     
     <div class="signal-row">
         <span class="sig sig-boll">BOLL 月✓ 周✓</span>
-        <span class="sig sig-macd">MACD 月✗ 或 周✓</span>
+        <span class="sig sig-macd">MACD 月✓ 或 周✗</span>
         <span class="sig sig-obv">OBV 月✓ 周✓</span>
         <span class="sig sig-dma">DMA 周✓</span>
         <span class="sig sig-amo">成交量 ✓</span>
         <span class="sig sig-kdj">KDJ 月✓</span>
         <span class="sig sig-v4">MA5 月✓</span>
-        <span class="sig sig-cap">流通市值 44.51亿 ✓</span>
+        <span class="sig sig-cap">流通市值 82.52亿 ✓</span>
+        <span class="sig sig-gap">跳空 月✗ 或 周✓</span>
+        <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
+    </div>
+    
+</div>
+
+<div class="stock-card">
+    <div class="card-top">
+        <div>
+            <div class="stock-name">绿盟科技</div>
+            <div class="stock-code">300369</div>
+        </div>
+        <div class="stock-price">
+            
+            <div class="price-value up">
+                19.75
+            </div>
+            <div class="price-change up">
+                +13.90%
+            </div>
+            
+        </div>
+    </div>
+    
+    <div class="card-bottom">
+        <div class="metric">
+            <div class="metric-label">开盘</div>
+            <div class="metric-value">17.45</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">最高</div>
+            <div class="metric-value">19.91</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">最低</div>
+            <div class="metric-value">17.45</div>
+        </div>
+    </div>
+    
+    
+    <div class="signal-row">
+        <span class="sig sig-boll">BOLL 月✓ 周✓</span>
+        <span class="sig sig-macd">MACD 月✓ 或 周✗</span>
+        <span class="sig sig-obv">OBV 月✓ 周✓</span>
+        <span class="sig sig-dma">DMA 周✓</span>
+        <span class="sig sig-amo">成交量 ✓</span>
+        <span class="sig sig-kdj">KDJ 月✓</span>
+        <span class="sig sig-v4">MA5 月✓</span>
+        <span class="sig sig-cap">流通市值 161.78亿 ✓</span>
+        <span class="sig sig-gap">跳空 月✓ 或 周✓</span>
+        <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
+    </div>
+    
+</div>
+
+<div class="stock-card">
+    <div class="card-top">
+        <div>
+            <div class="stock-name">飞亚达</div>
+            <div class="stock-code">000026</div>
+        </div>
+        <div class="stock-price">
+            
+            <div class="price-value up">
+                29.67
+            </div>
+            <div class="price-change up">
+                +3.67%
+            </div>
+            
+        </div>
+    </div>
+    
+    <div class="card-bottom">
+        <div class="metric">
+            <div class="metric-label">开盘</div>
+            <div class="metric-value">28.55</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">最高</div>
+            <div class="metric-value">30.15</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">最低</div>
+            <div class="metric-value">28.01</div>
+        </div>
+    </div>
+    
+    
+    <div class="signal-row">
+        <span class="sig sig-boll">BOLL 月✓ 周✓</span>
+        <span class="sig sig-macd">MACD 月✓ 或 周✓</span>
+        <span class="sig sig-obv">OBV 月✓ 周✓</span>
+        <span class="sig sig-dma">DMA 周✓</span>
+        <span class="sig sig-amo">成交量 ✓</span>
+        <span class="sig sig-kdj">KDJ 月✓</span>
+        <span class="sig sig-v4">MA5 月✓</span>
+        <span class="sig sig-cap">流通市值 108.13亿 ✓</span>
+        <span class="sig sig-gap">跳空 月✗ 或 周✓</span>
+        <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
+    </div>
+    
+</div>
+
+<div class="stock-card">
+    <div class="card-top">
+        <div>
+            <div class="stock-name">襄阳轴承</div>
+            <div class="stock-code">000678</div>
+        </div>
+        <div class="stock-price">
+            
+            <div class="price-value up">
+                14.92
+            </div>
+            <div class="price-change up">
+                +2.75%
+            </div>
+            
+        </div>
+    </div>
+    
+    <div class="card-bottom">
+        <div class="metric">
+            <div class="metric-label">开盘</div>
+            <div class="metric-value">14.45</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">最高</div>
+            <div class="metric-value">15.18</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">最低</div>
+            <div class="metric-value">14.20</div>
+        </div>
+    </div>
+    
+    
+    <div class="signal-row">
+        <span class="sig sig-boll">BOLL 月✓ 周✓</span>
+        <span class="sig sig-macd">MACD 月✓ 或 周✗</span>
+        <span class="sig sig-obv">OBV 月✓ 周✓</span>
+        <span class="sig sig-dma">DMA 周✓</span>
+        <span class="sig sig-amo">成交量 ✓</span>
+        <span class="sig sig-kdj">KDJ 月✓</span>
+        <span class="sig sig-v4">MA5 月✓</span>
+        <span class="sig sig-cap">流通市值 68.57亿 ✓</span>
         <span class="sig sig-gap">跳空 月✗ 或 周✓</span>
         <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
     </div>
@@ -883,10 +638,10 @@ if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400
         <div class="stock-price">
             
             <div class="price-value down">
-                33.43
+                33.31
             </div>
             <div class="price-change down">
-                -9.99%
+                -0.36%
             </div>
             
         </div>
@@ -895,15 +650,15 @@ if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400
     <div class="card-bottom">
         <div class="metric">
             <div class="metric-label">开盘</div>
-            <div class="metric-value">36.58</div>
+            <div class="metric-value">32.25</div>
         </div>
         <div class="metric">
             <div class="metric-label">最高</div>
-            <div class="metric-value">36.88</div>
+            <div class="metric-value">34.32</div>
         </div>
         <div class="metric">
             <div class="metric-label">最低</div>
-            <div class="metric-value">33.43</div>
+            <div class="metric-value">30.20</div>
         </div>
     </div>
     
@@ -916,8 +671,155 @@ if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400
         <span class="sig sig-amo">成交量 ✓</span>
         <span class="sig sig-kdj">KDJ 月✓</span>
         <span class="sig sig-v4">MA5 月✓</span>
-        <span class="sig sig-cap">流通市值 47.30亿 ✓</span>
+        <span class="sig sig-cap">流通市值 47.13亿 ✓</span>
         <span class="sig sig-gap">跳空 月✗ 或 周✓</span>
+        <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
+    </div>
+    
+</div>
+
+<div class="stock-card">
+    <div class="card-top">
+        <div>
+            <div class="stock-name">秦川机床</div>
+            <div class="stock-code">000837</div>
+        </div>
+        <div class="stock-price">
+            
+            <div class="price-value up">
+                15.29
+            </div>
+            <div class="price-change up">
+                +0.20%
+            </div>
+            
+        </div>
+    </div>
+    
+    <div class="card-bottom">
+        <div class="metric">
+            <div class="metric-label">开盘</div>
+            <div class="metric-value">14.64</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">最高</div>
+            <div class="metric-value">15.60</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">最低</div>
+            <div class="metric-value">14.26</div>
+        </div>
+    </div>
+    
+    
+    <div class="signal-row">
+        <span class="sig sig-boll">BOLL 月✓ 周✓</span>
+        <span class="sig sig-macd">MACD 月✓ 或 周✗</span>
+        <span class="sig sig-obv">OBV 月✓ 周✓</span>
+        <span class="sig sig-dma">DMA 周✓</span>
+        <span class="sig sig-amo">成交量 ✓</span>
+        <span class="sig sig-kdj">KDJ 月✓</span>
+        <span class="sig sig-v4">MA5 月✓</span>
+        <span class="sig sig-cap">流通市值 154.03亿 ✓</span>
+        <span class="sig sig-gap">跳空 月✗ 或 周✓</span>
+        <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
+    </div>
+    
+</div>
+
+<div class="stock-card">
+    <div class="card-top">
+        <div>
+            <div class="stock-name">南方传媒</div>
+            <div class="stock-code">601900</div>
+        </div>
+        <div class="stock-price">
+            
+            <div class="price-value down">
+                15.86
+            </div>
+            <div class="price-change down">
+                -1.55%
+            </div>
+            
+        </div>
+    </div>
+    
+    <div class="card-bottom">
+        <div class="metric">
+            <div class="metric-label">开盘</div>
+            <div class="metric-value">16.04</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">最高</div>
+            <div class="metric-value">16.18</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">最低</div>
+            <div class="metric-value">15.80</div>
+        </div>
+    </div>
+    
+    
+    <div class="signal-row">
+        <span class="sig sig-boll">BOLL 月✓ 周✓</span>
+        <span class="sig sig-macd">MACD 月✓ 或 周✗</span>
+        <span class="sig sig-obv">OBV 月✓ 周✓</span>
+        <span class="sig sig-dma">DMA 周✓</span>
+        <span class="sig sig-amo">成交量 ✓</span>
+        <span class="sig sig-kdj">KDJ 月✓</span>
+        <span class="sig sig-v4">MA5 月✓</span>
+        <span class="sig sig-cap">流通市值 139.88亿 ✓</span>
+        <span class="sig sig-gap">跳空 月✗ 或 周✓</span>
+        <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
+    </div>
+    
+</div>
+
+<div class="stock-card">
+    <div class="card-top">
+        <div>
+            <div class="stock-name">地素时尚</div>
+            <div class="stock-code">603587</div>
+        </div>
+        <div class="stock-price">
+            
+            <div class="price-value down">
+                15.65
+            </div>
+            <div class="price-change down">
+                -0.13%
+            </div>
+            
+        </div>
+    </div>
+    
+    <div class="card-bottom">
+        <div class="metric">
+            <div class="metric-label">开盘</div>
+            <div class="metric-value">15.65</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">最高</div>
+            <div class="metric-value">15.77</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">最低</div>
+            <div class="metric-value">15.51</div>
+        </div>
+    </div>
+    
+    
+    <div class="signal-row">
+        <span class="sig sig-boll">BOLL 月✓ 周✓</span>
+        <span class="sig sig-macd">MACD 月✓ 或 周✗</span>
+        <span class="sig sig-obv">OBV 月✓ 周✓</span>
+        <span class="sig sig-dma">DMA 周✓</span>
+        <span class="sig sig-amo">成交量 ✓</span>
+        <span class="sig sig-kdj">KDJ 月✓</span>
+        <span class="sig sig-v4">MA5 月✓</span>
+        <span class="sig sig-cap">流通市值 73.98亿 ✓</span>
+        <span class="sig sig-gap">跳空 月✓ 或 周✓</span>
         <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
     </div>
     
@@ -931,11 +833,11 @@ if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400
         </div>
         <div class="stock-price">
             
-            <div class="price-value flat">
-                20.02
+            <div class="price-value up">
+                20.82
             </div>
-            <div class="price-change flat">
-                0.00%
+            <div class="price-change up">
+                +4.00%
             </div>
             
         </div>
@@ -944,15 +846,15 @@ if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400
     <div class="card-bottom">
         <div class="metric">
             <div class="metric-label">开盘</div>
-            <div class="metric-value">19.94</div>
+            <div class="metric-value">20.02</div>
         </div>
         <div class="metric">
             <div class="metric-label">最高</div>
-            <div class="metric-value">20.20</div>
+            <div class="metric-value">21.05</div>
         </div>
         <div class="metric">
             <div class="metric-label">最低</div>
-            <div class="metric-value">19.41</div>
+            <div class="metric-value">19.80</div>
         </div>
     </div>
     
@@ -965,7 +867,7 @@ if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400
         <span class="sig sig-amo">成交量 ✓</span>
         <span class="sig sig-kdj">KDJ 月✓</span>
         <span class="sig sig-v4">MA5 月✓</span>
-        <span class="sig sig-cap">流通市值 55.26亿 ✓</span>
+        <span class="sig sig-cap">流通市值 57.46亿 ✓</span>
         <span class="sig sig-gap">跳空 月✗ 或 周✓</span>
         <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
     </div>
@@ -981,10 +883,10 @@ if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400
         <div class="stock-price">
             
             <div class="price-value up">
-                63.49
+                73.68
             </div>
             <div class="price-change up">
-                +7.98%
+                +16.05%
             </div>
             
         </div>
@@ -993,15 +895,15 @@ if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400
     <div class="card-bottom">
         <div class="metric">
             <div class="metric-label">开盘</div>
-            <div class="metric-value">59.68</div>
+            <div class="metric-value">66.00</div>
         </div>
         <div class="metric">
             <div class="metric-label">最高</div>
-            <div class="metric-value">70.00</div>
+            <div class="metric-value">74.80</div>
         </div>
         <div class="metric">
             <div class="metric-label">最低</div>
-            <div class="metric-value">59.68</div>
+            <div class="metric-value">63.06</div>
         </div>
     </div>
     
@@ -1014,8 +916,106 @@ if (dataDay && Date.now() - Date.parse(dataDay[0] + "T15:00:00+08:00") > 4*86400
         <span class="sig sig-amo">成交量 ✓</span>
         <span class="sig sig-kdj">KDJ 月✓</span>
         <span class="sig sig-v4">MA5 月✓</span>
-        <span class="sig sig-cap">流通市值 106.84亿 ✓</span>
+        <span class="sig sig-cap">流通市值 123.99亿 ✓</span>
         <span class="sig sig-gap">跳空 月✓ 或 周✓</span>
+        <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
+    </div>
+    
+</div>
+
+<div class="stock-card">
+    <div class="card-top">
+        <div>
+            <div class="stock-name">天邑股份</div>
+            <div class="stock-code">300504</div>
+        </div>
+        <div class="stock-price">
+            
+            <div class="price-value up">
+                20.20
+            </div>
+            <div class="price-change up">
+                +5.98%
+            </div>
+            
+        </div>
+    </div>
+    
+    <div class="card-bottom">
+        <div class="metric">
+            <div class="metric-label">开盘</div>
+            <div class="metric-value">18.97</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">最高</div>
+            <div class="metric-value">20.85</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">最低</div>
+            <div class="metric-value">18.88</div>
+        </div>
+    </div>
+    
+    
+    <div class="signal-row">
+        <span class="sig sig-boll">BOLL 月✓ 周✓</span>
+        <span class="sig sig-macd">MACD 月✗ 或 周✓</span>
+        <span class="sig sig-obv">OBV 月✓ 周✓</span>
+        <span class="sig sig-dma">DMA 周✓</span>
+        <span class="sig sig-amo">成交量 ✓</span>
+        <span class="sig sig-kdj">KDJ 月✓</span>
+        <span class="sig sig-v4">MA5 月✓</span>
+        <span class="sig sig-cap">流通市值 44.48亿 ✓</span>
+        <span class="sig sig-gap">跳空 月✗ 或 周✓</span>
+        <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
+    </div>
+    
+</div>
+
+<div class="stock-card">
+    <div class="card-top">
+        <div>
+            <div class="stock-name">鹿山新材</div>
+            <div class="stock-code">603051</div>
+        </div>
+        <div class="stock-price">
+            
+            <div class="price-value up">
+                28.12
+            </div>
+            <div class="price-change up">
+                +2.11%
+            </div>
+            
+        </div>
+    </div>
+    
+    <div class="card-bottom">
+        <div class="metric">
+            <div class="metric-label">开盘</div>
+            <div class="metric-value">27.31</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">最高</div>
+            <div class="metric-value">28.51</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">最低</div>
+            <div class="metric-value">26.65</div>
+        </div>
+    </div>
+    
+    
+    <div class="signal-row">
+        <span class="sig sig-boll">BOLL 月✓ 周✓</span>
+        <span class="sig sig-macd">MACD 月✗ 或 周✓</span>
+        <span class="sig sig-obv">OBV 月✓ 周✓</span>
+        <span class="sig sig-dma">DMA 周✓</span>
+        <span class="sig sig-amo">成交量 ✓</span>
+        <span class="sig sig-kdj">KDJ 月✓</span>
+        <span class="sig sig-v4">MA5 月✓</span>
+        <span class="sig sig-cap">流通市值 45.45亿 ✓</span>
+        <span class="sig sig-gap">跳空 月✗ 或 周✓</span>
         <span class="sig sig-boll">鸭口后周收盘&gt;中轨 周✓</span>
     </div>
     
